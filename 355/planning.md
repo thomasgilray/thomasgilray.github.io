@@ -44,5 +44,5 @@ These are planning and retrospective notes, one row per class meeting. For the s
 | **Tue, Dec 1**<span class="wk">Week 15</span> | **Readings:** Section 2 of [our lambda calculus notes](/355/lambda-calculus.pdf).<br>Lambda Calculus. Interpreters in Scheme. {.row-weekstart} |
 | **Thu, Dec 3** | Lambda Calculus. Interpreters in Scheme.<br>**Coding Exam 3.** |
 | **Tue, Dec 8**<span class="wk">Week 16</span> | **Readings:** [*Foundations of Databases*](http://webdam.inria.fr/Alice/pdfs/all.pdf), §12.0, §12.1, §12.3, and §13.1.<br>Datalog and logic programming.<br>**Take-home Exam 5 released.** [(slides from today)](/355/slides/sat-datalog.pdf){: .aside } {.row-weekstart} |
-| **Thu, Dec 10** | Final project presentations. Course wrap-up.<br>**Final project reports due** on Canvas by 11:59pm. |
+| **Thu, Dec 10** | Final project presentations. Each project group should join our [Zoom call](https://wsu.zoom.us/j/89637192255?pwd=x0ns5NFON3lfnSZGHhwCbE1bDfVmi7.1) with 1–2 laptops to record their audio and show any demo. Course wrap-up.<br>**Final project reports due** on Canvas by 11:59pm. |
 | **Dec 14–18**<span class="wk">Finals</span> | **Take-home Exam 5 due** on Canvas by 6:30pm, Wednesday, Dec 16. (Submitted via Canvas; see Canvas for the prompt.) {.row-weekstart} |
